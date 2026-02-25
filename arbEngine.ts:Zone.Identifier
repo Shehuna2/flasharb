@@ -1,0 +1,4 @@
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://claude.ai/chat/e74f89a0-e28a-4bad-ab73-c319c2f5f998
+HostUrl=https://claude.ai/api/organizations/1f8adf2a-bedd-4f15-9537-fc2f1250d747/conversations/e74f89a0-e28a-4bad-ab73-c319c2f5f998/wiggle/download-file?path=%2Fmnt%2Fuser-data%2Foutputs%2Fflasharb%2Fbot%2Fsrc%2FarbEngine.ts
